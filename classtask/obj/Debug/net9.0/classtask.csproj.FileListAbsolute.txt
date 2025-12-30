@@ -1,0 +1,14 @@
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\bin\Debug\net9.0\classtask.exe
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\bin\Debug\net9.0\classtask.deps.json
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\bin\Debug\net9.0\classtask.runtimeconfig.json
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\bin\Debug\net9.0\classtask.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\bin\Debug\net9.0\classtask.pdb
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.AssemblyInfoInputs.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.AssemblyInfo.cs
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.csproj.CoreCompileInputs.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\refint\classtask.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.pdb
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\classtask.genruntimeconfig.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day3\classtask\obj\Debug\net9.0\ref\classtask.dll
